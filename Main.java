@@ -8,7 +8,7 @@ public class Main extends JFrame {
     private JPanel panelArbol;
     private JTextField texto;
     private RBT<Integer> rbt = new RBT<>();
-    // Mapa de posiciones como atributo
+    // Mapa de posiciones como atributos
     private Map<Nodo<Integer>, Point> posiciones = new HashMap<>();
     
     public Main() {
